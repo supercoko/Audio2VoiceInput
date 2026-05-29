@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Claude Code 本地状态
+.claude/
+
+# 临时音频/测试产物
+*.tmp
